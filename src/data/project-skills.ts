@@ -18,6 +18,7 @@ const projectSkills: Skill[] = [
   { name: 'Laravel', icon: 'devicon:laravel' },
   { name: 'Docker', icon: 'devicon:docker' },
   { name: 'Bun', icon: 'devicon:bun' },
+  { name: 'Swift', icon: 'devicon:swift' },
   { name: 'Hono', icon: 'simple-icons:hono', iconTone: 'hono' },
   { name: 'SQLite', icon: 'devicon:sqlite' },
   { name: 'Drizzle', icon: 'simple-icons:drizzle', iconTone: 'drizzle' },

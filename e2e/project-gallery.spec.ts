@@ -95,20 +95,20 @@ test.describe('project gallery', () => {
         .toBe('true');
 
       const openButtons = page.getByRole('button', { name: /open screenshot:/i });
-      await expect(openButtons).toHaveCount(4);
+      await expect(openButtons).toHaveCount(5);
 
       await openButtons.first().click();
 
       const dialog = page.getByRole('dialog');
       await expect(dialog).toBeVisible();
-      await expect(dialog.getByText('1 / 4')).toBeVisible();
+      await expect(dialog.getByText('1 / 5')).toBeVisible();
 
       const imageToggle = dialog.getByRole('button', { name: /zoom screenshot|reset screenshot zoom/i });
       await imageToggle.click();
       await expect(imageToggle).toHaveAttribute('aria-pressed', 'true');
 
       await dialog.getByRole('button', { name: /next image/i }).click();
-      await expect(dialog.getByText('2 / 4')).toBeVisible();
+      await expect(dialog.getByText('2 / 5')).toBeVisible();
 
       await dialog.locator('button[slot="close"]:visible').click();
       await expect(dialog).toHaveCount(0);
