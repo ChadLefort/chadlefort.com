@@ -1,0 +1,95 @@
+---
+title: Visor
+subtitle: October 2025 – Present
+summary: >
+  Built an open source app for working with AI coding agents side by side. Each
+  ticket gets one conversation that runs from research to a green pull request,
+  in a Mac app, a Linux app or a terminal.
+cover: ../../assets/projects/visor/visor_cover.png
+coverAlt: Visor's eye logo beside its name and the words "work with your agents side by side"
+gallery:
+  - src: ../../assets/projects/visor/visor_needs-you.webp
+    alt: The home page with the Needs you list, today's calendar and todos
+    device: desktop
+  - src: ../../assets/projects/visor/visor_mac-app.webp
+    alt: The Mac app with two panes, a chat in the Validate stage and a browser showing the page it's changing
+    device: desktop
+  - src: ../../assets/projects/visor/visor_jira.webp
+    alt: The Jira page showing a sprint board with To Do, In Progress, Code Review and QA columns
+    device: desktop
+  - src: ../../assets/projects/visor/visor_review.webp
+    alt: A GitHub pull request with its conversation, reviewers, labels and stacked pull requests
+    device: desktop
+  - src: ../../assets/projects/visor/visor_iphone.webp
+    alt: The iPhone app's Needs you page with an approval, a blocker and a question
+    device: mobile
+externalUrl: https://visor.chadlefort.com
+repoUrl: https://github.com/ChadLefort/visor
+tech:
+  - TypeScript
+  - React
+  - React Aria
+  - TanStack Router
+  - TanStack Query
+  - Zustand
+  - Tailwind
+  - Bun
+  - Hono
+  - SQLite
+  - Drizzle
+  - Zod
+  - Swift
+  - Playwright
+featured: true
+span: lg
+start: '10-01-2025'
+end: '12-25-2026'
+---
+
+## Problem
+
+My day was spread across too many places: agent sessions in terminal tabs, Jira in one browser tab, GitHub pull requests in another, and a pile of worktrees and dev servers I had to keep track of by hand. AI agents could do real work on a ticket, but a long session in a terminal gave me no clear picture of where it stood, what it was waiting on, or when it was safe to step away. Nothing tied the ticket, the agent, the branch and the pull request together.
+
+## Solution
+
+I built Visor, an app that runs on my own machine and puts all of that in one place. Each Jira ticket or project todo gets one agent conversation that moves through Research, Branch, Reproduce, Implement, Validate, Review, Publish and Babysit.
+
+### **Staged agent workflow**
+
+- One durable agent conversation per item, with a stage bar, checklists and subagents
+- Manual mode pauses for approval after each stage, Auto mode continues until blocked
+- Limits on every workflow: read-only research, no merging, no pushing the default branch, and Jira changes limited to moving the ticket
+
+### **Workspaces**
+
+- Each item gets its own Git worktree, installed dependencies and dev servers on their own ports
+- Built-in terminals and a code editor for each workspace
+- A chat can get its own Linux VM, with its own copy of the project
+- Big work splits into parallel runs on the models and machines I pick
+
+### **Jira and GitHub**
+
+- A Jira board with search, backlog and filters
+- A GitHub page for pull requests, stacked pull requests, reviews, checks and deploys
+- A Needs You list that gathers every approval, blocker and finished run in one place
+
+### **Apps**
+
+- A native Mac app in Swift, where chats, files, terminals and a browser split one window
+- An iPhone app for answering questions and approvals away from my desk
+- A Linux desktop app, and a terminal version that also runs on a server without a screen
+
+### **Architecture**
+
+- A Bun and Hono backend with SQLite and Drizzle, which keeps conversations in a private local profile
+- One backend behind every app, so a chat started on the Mac continues on the phone or in the terminal
+- A React front end on TanStack Router, TanStack Query, Zustand and React Aria Components, styled with Tailwind
+- Bun, Playwright and Swift tests, with a demo mode on fixture data for screenshots and end-to-end runs
+
+## Impact
+
+- Version 0.1.0 is public, with a notarized Mac app, Linux packages and Homebrew installs.
+- One window for agent work, tickets, pull requests and dev servers.
+- I can hand a ticket to an agent and come back when it needs me, instead of watching a terminal.
+- Clear limits on what an agent can do make it safe to run several at once.
+- I use it every day for my own work.

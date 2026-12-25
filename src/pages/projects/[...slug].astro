@@ -113,6 +113,8 @@ const gallery = await Promise.all(
   })
 );
 
+const firstShot = project.data.gallery?.[0];
+
 const coverImage: Partial<ComponentProps<typeof Picture>> = {
   widths: [640, 960, 1280, 1600],
   sizes: '(min-width: 768px) 640px, 100vw',
@@ -217,11 +219,11 @@ const breadcrumbLd = {
 
           {
             project.data.cover &&
-              (gallery.length > 0 ? (
+              (firstShot ? (
                 <ProjectHeroGalleryButton client:idle>
                   <Picture
-                    src={project.data.cover}
-                    alt={project.data.coverAlt ?? project.data.title}
+                    src={firstShot.src}
+                    alt={firstShot.alt}
                     {...coverImage}
                     pictureAttributes={{ class: 'block size-full' }}
                   />

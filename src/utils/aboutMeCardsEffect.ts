@@ -7,14 +7,14 @@ const CARDS_EFFECT = {
   rotate: true
 } as const;
 
-export type CardsTransformOptions = {
+type CardsTransformOptions = {
   dragging: boolean;
   dragToNext: boolean;
   slideIndex: number;
   floorIndex: number;
 };
 
-export type CardsTransformStyle = {
+type CardsTransformStyle = {
   transform: string;
   zIndex: number;
   shadowOpacity: number;
