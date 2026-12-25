@@ -24,7 +24,7 @@ export default defineConfig({
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
   webServer: {
-    command: 'bun run build && bun run preview -- --port 4325 --host 127.0.0.1',
+    command: 'bun run build && bun run preview -- --port 4325 --host 127.0.0.1 --ignore-lock',
     url: 'http://127.0.0.1:4325',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000
